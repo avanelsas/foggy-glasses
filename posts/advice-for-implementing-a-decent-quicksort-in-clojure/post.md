@@ -340,7 +340,7 @@ This implementation is faster. On 100,000 numbers the results look like this:
 
 The next thing I can think of is to look at `concat`. It is a very useful and easy to read function, but I am not certain that it is quick. Perhaps we can replace the `concat` and use transients for that too. I can try using `reduce` again and set it up to use transients as well.
 
-I want to somehow build the three lists with `reduce` and then add the recursive results to that. The solution is like the one used above. We can use `reduce `in combination with `conj!` and a transient `[]` to build the data structures. The only thing to think about is how to create the list of lists that we are building.
+I want to somehow build the three lists with `reduce` and then add the recursive results to that. The solution is like the one used above. We can use `reduce` in combination with `conj!` and a transient `[]` to build the data structures. The only thing to think about is how to create the list of lists that we are building.
 
 ### As->
 
@@ -458,7 +458,7 @@ There are still possibilities to further improve this code. Perhaps a good next 
 
 ## Conclusion
 
-It is easy to get an LLM to write code for you. And it might (or might not) be better code than what you are capable of. The real issue is that when you try to outsource your brain, the LLM will deliver, but you do not know what. You have few means to figure out if it is what you asked for. Not only does it make merging code more difficult, but it literally dumbs you down, as you likely will have difficulty what was built.
+It is easy to get an LLM to write code for you. And it might (or might not) be better code than what you are capable of. The real issue is that when you try to outsource your brain, the LLM will deliver, but you do not know what. You have few means to figure out if it is what you asked for. Not only does it make merging code more difficult, but it literally dumbs you down, as you likely will have difficulty understanding what was built.
 
 I tried something in between. I want to be responsible for the things I create, so that implies I must write the code myself. My knowledge and experience can get me to a certain level. I can ask a colleague to provide advice, look at open-source code, search stack overflow or other online sources. I can now also ask an LLM to ask me questions so that I can explore things I had not thought about or did not know about.
 
