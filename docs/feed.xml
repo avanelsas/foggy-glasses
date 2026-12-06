@@ -4,10 +4,17 @@
   <id>https://avanelsas.github.io/foggy-glasses/</id>
   <link href="https://avanelsas.github.io/foggy-glasses/"/>
   <link rel="self" href="https://avanelsas.github.io/foggy-glasses/feed.xml"/>
-  <updated>2026-11-29T12:20:56+01:00</updated>
+  <updated>2026-12-06T21:21:02+01:00</updated>
   <author>
     <name>Alexander van Elsas</name>
   </author>
+  <entry>
+    <title>An AI based Peter Principle detector</title>
+    <link href="https://avanelsas.github.io/foggy-glasses/an-ai-based-peter-principle-detector/"/>
+    <id>https://avanelsas.github.io/foggy-glasses/an-ai-based-peter-principle-detector/</id>
+    <updated>2026-12-06T21:21:02+01:00</updated>
+    <summary>A lot has been written about the use of LLMs in software engineering. Some of the stories that stand out to me are the comments that developers make about the way their companies deal with LLM use.</summary>
+  </entry>
   <entry>
     <title>Advice for Implementing a Decent Quicksort in Clojure</title>
     <link href="https://avanelsas.github.io/foggy-glasses/advice-for-implementing-a-decent-quicksort-in-clojure/"/>
