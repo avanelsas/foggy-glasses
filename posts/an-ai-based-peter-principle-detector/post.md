@@ -52,7 +52,7 @@ No worries, it is a great bank. My LLM says so and it has written 100,000 unit t
 
 Now ask yourself. Would be willing to place your savings in that bank?
 
-## Peter principle detector
+## Outsourcing your brain is a bad idea
 
 I've heard developers say that they work with colleagues who do not know things anymore. They have outsourced their brain to an LLM. Or managers that tell developers how to solve a problem, because their chat LLM had figured it all out. 
 
