@@ -72,7 +72,7 @@ And because of that, they are willing to base decisions for the company on the b
 
 I guess that is a novel side effect of an LLM. If used unresponsible, perhaps it could be a reasonably effective Peter Principle detector?
 
-
+#best_practices #software_processes #Peter_Principle #LLM
 
 
 

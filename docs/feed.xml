@@ -14,6 +14,10 @@
     <id>https://avanelsas.github.io/foggy-glasses/an-ai-based-peter-principle-detector/</id>
     <updated>2026-12-06T21:21:02+01:00</updated>
     <summary>A lot has been written about the use of LLMs in software engineering. Some of the stories that stand out to me are the comments that developers make about the way their companies deal with LLM use.</summary>
+    <category term="best practices"/>
+    <category term="software processes"/>
+    <category term="Peter Principle"/>
+    <category term="LLM"/>
   </entry>
   <entry>
     <title>Advice for Implementing a Decent Quicksort in Clojure</title>
