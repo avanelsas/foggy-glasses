@@ -4,10 +4,20 @@
   <id>https://avanelsas.github.io/foggy-glasses/</id>
   <link href="https://avanelsas.github.io/foggy-glasses/"/>
   <link rel="self" href="https://avanelsas.github.io/foggy-glasses/feed.xml"/>
-  <updated>2026-12-14T16:08:10+01:00</updated>
+  <updated>2026-12-17T11:40:22+01:00</updated>
   <author>
     <name>Alexander van Elsas</name>
   </author>
+  <entry>
+    <title>How amazing turns into ordinary</title>
+    <link href="https://avanelsas.github.io/foggy-glasses/how-amazing-turns-into-ordinary/"/>
+    <id>https://avanelsas.github.io/foggy-glasses/how-amazing-turns-into-ordinary/</id>
+    <updated>2026-12-17T11:40:22+01:00</updated>
+    <summary>I was in the USA in 1999 for a conference. At some point I had half a day off and decided to take a walk. I noticed a big poster outside a movie theatre that read &quot;What is the matrix&quot;. I'd never heard of it and as I had nothing to do I decided to watch the movie.</summary>
+    <category term="creation"/>
+    <category term="generation"/>
+    <category term="LLMs"/>
+  </entry>
   <entry>
     <title>A wasteful way to create stuff</title>
     <link href="https://avanelsas.github.io/foggy-glasses/a-wasteful-way-to-create-stuff/"/>
