@@ -8,7 +8,7 @@ I bought myself a coke (why do Americans insist on giving you buckets instead of
 
 Within 2 minutes I had no idea what I got myself into. The movie was weird, odd, and yet incredibly fascinating. The camera work was something I had never seen. An hour and a half into the movie I had to visit the bathroom as the drink took its toll. But I didn't leave. I couldn't miss a second of that movie. Afterwards I left the theatre completely blown away by the movie. It was amazing. Something I could never have dreamed up.
 
-## After amazenent, the magic is gone
+## After amazement, the magic is gone
 
 Fast forward to 2003, and the second Matrix movie came out. I went, enjoyed it, but the fascination, the wonder, the amazingness, it was not there anymore. Something was ruined when the first movie came out. It showed something impossible being accomplished and the wonder of that died with that movie.
 
@@ -20,7 +20,7 @@ The most impressive museum I've been to in my life is the Louvre. The huge build
 
 One thing when staring at a large painting (some of them can reach almost 6 by 10 meters) is the feeling of the work put into creating it. It wasn't created using a prompt. Years of study, learning, growing, and then years of the actual work to paint are poured into such a masterpiece. I can be just as impressed with its beauty, the feeling it calls up, as well as the craft needed to accomplish such a task. The combination of all these things give the artwork soul.
 
-Small disclosure, I am very happily married to the most beautiful woman in the world, who happens to be, unlike me, a super creative person too. She draws, paints, creates handmade glass beads and jewelry, does pottery, and has even tried to learn me to draw and paint stuff myself.
+Small disclosure, I am very happily married to the most beautiful woman in the world, who happens to be, unlike me, a super creative person. She draws, paints, creates handmade glass beads and jewelry, does pottery, and has even tried to learn me to draw and paint stuff myself.
 
 ## Generation at zero-cost becomes ordinary
 
