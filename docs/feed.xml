@@ -16,7 +16,7 @@
     <summary>I was in the USA in 1999 for a conference. At some point I had half a day off and decided to take a walk. I noticed a big poster outside a movie theatre that read &quot;What is the matrix&quot;. I'd never heard of it and as I had nothing to do I decided to watch the movie.</summary>
     <category term="creation"/>
     <category term="generation"/>
-    <category term="LLMs"/>
+    <category term="LLM"/>
   </entry>
   <entry>
     <title>A wasteful way to create stuff</title>
@@ -26,7 +26,7 @@
     <summary>I am constantly amazed and surprised by the projects spawn using LLMs. Any given day on Hacker News shows an incredible number of new projects. The Show HN feed is so full now that it is impossible to follow all new projects. The new and even the front page of HN are also filled…</summary>
     <category term="wasteful stuff"/>
     <category term="code generation"/>
-    <category term="LLMs"/>
+    <category term="LLM"/>
   </entry>
   <entry>
     <title>An AI based Peter Principle detector</title>

@@ -58,7 +58,7 @@ My advice would be to stop generating things. Start imagining, start dreaming, l
 
 And when you are ready, create something amazing.
 
-#creation #generation #LLMs
+#creation #generation #LLM
 
 
 

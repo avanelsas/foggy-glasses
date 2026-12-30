@@ -59,4 +59,4 @@ You have to believe it yourself and then do something about it. That is what we 
 
 The rest? That's just stuff we probably don't really need.
 
-#wasteful_stuff #code_generation #LLMs
+#wasteful_stuff #code_generation #LLM
